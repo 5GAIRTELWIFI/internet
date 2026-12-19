@@ -20,7 +20,7 @@ ol{counter-reset:n}ol li:before{counter-increment:n;content:counter(n);backgroun
 <section class="hero"><h1>Fast, Reliable Home Internet in <span id="place">Kenya</span></h1>
 <p>Airtel 5G SmartConnect brings high-speed WiFi to your home without a fibre connection. Installation costs Ksh 1,000, payable after setup.</p>
 <div class="row actions"><a class="btn" href="#request">Request Installation</a><a class="btn light" href="#plans">View Plans</a></div>
-<small>Javan Rolynce &middot; <a href="tel:+254734969787">Call 0734969787</a> or <a class="wa" href="https://wa.me/254734969787">chat on WhatsApp</a></small></section>
+<small><a href="tel:+254734969787">Call 0734969787</a> or <a class="wa" href="https://wa.me/254734969787">chat on WhatsApp</a></small></section>
 <section><h2>Why Most Home Internet Fails</h2><div class="row">
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4H22V18H2Z M8 22H16 M10 8L15 11L10 14Z"/></svg>Buffering on Netflix & YouTube</article><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5H20V17H4Z M4 17L1 20H23L20 17"/></svg>Unstable calls & online classes</article><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V17M9 20V13M15 20V9M21 20V4"/></svg>Weak signal in some rooms</article></div></section>
 <section><h2>How Airtel 5G SmartConnect Helps</h2><ul><li>Stream, download and make video calls</li><li>A weather-resistant outdoor unit picks up the 5G signal</li><li>A high-gain antenna improves reception</li><li>Mount the unit on a wall, pole or rooftop</li><li>Connect multiple devices at home</li><li>Pay only after installation</li></ul></section>
@@ -28,7 +28,7 @@ ol{counter-reset:n}ol li:before{counter-increment:n;content:counter(n);backgroun
 <article><h3>Standard Plan</h3><del>Was Ksh 3,000</del><div class="price">Ksh 2,499</div><small>per 30 days</small><ul><li><strong>15 Mbps</strong></li><li>1–5 devices</li><li>Browsing & streaming</li></ul><a class="btn" href="#request" data-plan="0">Choose Plan</a></article><article><h3>Premium Plan</h3><del>Was Ksh 4,000</del><div class="price">Ksh 2,999</div><small>per 30 days</small><ul><li><strong>40 Mbps</strong></li><li>5–15 devices</li><li>Streaming, Zoom & gaming</li></ul><a class="btn" href="#request" data-plan="1">Choose Plan</a></article></div>Installation fee <b>Ksh 1,000</b> (pay after setup)</section>
 <section><h2>How It Works</h2><ol><li>Request installation via WhatsApp</li><li>We confirm coverage and timing</li><li>We install WiFi at your home</li><li>Pay after setup</li></ol></section>
 <section><h2>Limited Daily Installations</h2><p>Book early to request your preferred installation date.</p><a class="book btn" href="#request">Book Now</a></section>
-<section id="request"><h2>Request Installation</h2><form><aside style="background:white;border-left:4px solid var(--red);padding:18px;margin-bottom:22px;border-radius:8px"><b>Javan Rolynce</b>
+<section id="request"><h2>Request Installation</h2><form><aside style="background:white;border-left:4px solid var(--red);padding:18px;margin-bottom:22px;border-radius:8px">
 <p>Hi &#128075; Thanks for your interest in our internet/WiFi services!</p>
 <p>We offer fast, reliable home and business WiFi with installation for Ksh 1,000 and local support in <span id="area">your area</span>.</p>
 To get you connected, please reply with:<br>
@@ -41,7 +41,7 @@ To get you connected, please reply with:<br>
 <label>WiFi use<select name="usage" required><option value="">Choose home or business</option><option>Home</option><option>Business</option></select></label><label>Plan<select name="plan"><option>15 Mbps — Ksh 2,499</option><option>40 Mbps — Ksh 2,999</option><option>Help me choose</option></select></label>
 <small>Coverage depends on your address. Review your details in WhatsApp and tap Send to request confirmation.</small>
 <button>Continue to WhatsApp</button></form></section></main>
-<footer>Javan Rolynce<br><a href="tel:+254734969787">Call 0734969787</a><br>Airtel Customer Care 100<br>&copy; 2026 Airtel 5G Kenya</footer>
+<footer><a href="tel:+254734969787">Call 0734969787</a><br>&copy; 2026 Airtel 5G Kenya</footer>
 <a class="btn dock wa" href="https://wa.me/254734969787">WhatsApp Now</a>
 <script>
 const counties="Mombasa|Kwale|Kilifi|Tana River|Lamu|Taita Taveta|Garissa|Wajir|Mandera|Marsabit|Isiolo|Meru|Tharaka Nithi|Embu|Kitui|Machakos|Makueni|Nyandarua|Nyeri|Kirinyaga|Murang'a|Kiambu|Turkana|West Pokot|Samburu|Trans Nzoia|Uasin Gishu|Elgeyo Marakwet|Nandi|Baringo|Laikipia|Nakuru|Narok|Kajiado|Kericho|Bomet|Kakamega|Vihiga|Bungoma|Busia|Siaya|Kisumu|Homa Bay|Migori|Kisii|Nyamira|Nairobi".split('|').sort()
@@ -56,7 +56,7 @@ function update(){
  field.setCustomValidity(field.value&&!c?'Choose a Kenyan county from the list.':'')
  document.querySelector('#area').textContent=c||'your area'
  document.querySelector('#place').textContent=c||'Kenya'
- document.querySelectorAll('.wa').forEach(a=>a.href=chat('Hi Javan, please check Airtel 5G WiFi availability'+(c?' in '+c:'')+'.'))
+ document.querySelectorAll('.wa').forEach(a=>a.href=chat('Hi, please check Airtel 5G WiFi availability'+(c?' in '+c:'')+'.'))
 }
 field.oninput=update
 field.onchange=()=>{
@@ -72,6 +72,6 @@ document.querySelectorAll('[data-plan]').forEach(a=>a.onclick=()=>form.elements.
 form.onsubmit=e=>{
  e.preventDefault()
  const d=Object.fromEntries(new FormData(form))
- location.href=chat(['Hi Javan, please confirm coverage and arrange Airtel 5G installation.',d.customer,d.phone,d.town+', '+match(d.county),d.landmark,d.usage+" use",d.plan].filter(Boolean).join('\n'))
+ location.href=chat(['Hi, please confirm coverage and arrange Airtel 5G installation.',d.customer,d.phone,d.town+', '+match(d.county),d.landmark,d.usage+" use",d.plan].filter(Boolean).join('\n'))
 }
 </script></body></html>
